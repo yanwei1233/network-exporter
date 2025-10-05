@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" aria-label="小区平面图（北/南/东门，20栋）" role="img">
+  <style>
+    .boundary { fill: #f8fafc; stroke: #2f3437; stroke-width: 4; }
+    .road { fill: #d9e2ec; }
+    .building { fill: #f2e6d9; stroke: #a1887f; stroke-width: 2; }
+    .label { font-family: "Noto Sans SC", "Noto Sans CJK", "Microsoft YaHei", Arial, sans-serif; font-size: 16px; fill: #222; }
+    .gate { font-weight: 700; font-size: 18px; }
+    .title { font-size: 24px; font-weight: 700; }
+  </style>
+
+  <!-- Title -->
+  <text class="label title" x="600" y="40" text-anchor="middle">小区平面图</text>
+
+  <!-- Site boundary -->
+  <rect class="boundary" x="100" y="100" width="1000" height="600" rx="10" />
+
+  <!-- Roads: central vertical + east connector + short gate spurs -->
+  <!-- Central vertical road inside the site -->
+  <rect class="road" x="580" y="110" width="40" height="580" rx="6" />
+  <!-- North gate spur (outside) -->
+  <rect class="road" x="580" y="70" width="40" height="40" rx="6" />
+  <!-- South gate spur (outside) -->
+  <rect class="road" x="580" y="690" width="40" height="40" rx="6" />
+  <!-- East connector road at mid-height -->
+  <rect class="road" x="620" y="385" width="480" height="30" rx="6" />
+
+  <!-- Gate labels -->
+  <text class="label gate" x="600" y="60" text-anchor="middle">北门</text>
+  <text class="label gate" x="600" y="745" text-anchor="middle">南门</text>
+  <text class="label gate" x="1130" y="405" text-anchor="middle">东门</text>
+
+  <!-- Buildings (20 total) -->
+  <!-- Grid positions: cols L: 140, 320; cols R: 630, 800, 970 | rows: 140, 250, 460, 570 -->
+  <!-- Row 1 -->
+  <rect class="building" x="140" y="140" width="120" height="70" rx="6" />
+  <text class="label" x="200" y="175" text-anchor="middle" dominant-baseline="middle">1栋</text>
+
+  <rect class="building" x="320" y="140" width="120" height="70" rx="6" />
+  <text class="label" x="380" y="175" text-anchor="middle" dominant-baseline="middle">2栋</text>
+
+  <rect class="building" x="630" y="140" width="120" height="70" rx="6" />
+  <text class="label" x="690" y="175" text-anchor="middle" dominant-baseline="middle">3栋</text>
+
+  <rect class="building" x="800" y="140" width="120" height="70" rx="6" />
+  <text class="label" x="860" y="175" text-anchor="middle" dominant-baseline="middle">4栋</text>
+
+  <rect class="building" x="970" y="140" width="120" height="70" rx="6" />
+  <text class="label" x="1030" y="175" text-anchor="middle" dominant-baseline="middle">5栋</text>
+
+  <!-- Row 2 -->
+  <rect class="building" x="140" y="250" width="120" height="70" rx="6" />
+  <text class="label" x="200" y="285" text-anchor="middle" dominant-baseline="middle">6栋</text>
+
+  <rect class="building" x="320" y="250" width="120" height="70" rx="6" />
+  <text class="label" x="380" y="285" text-anchor="middle" dominant-baseline="middle">7栋</text>
+
+  <rect class="building" x="630" y="250" width="120" height="70" rx="6" />
+  <text class="label" x="690" y="285" text-anchor="middle" dominant-baseline="middle">8栋</text>
+
+  <rect class="building" x="800" y="250" width="120" height="70" rx="6" />
+  <text class="label" x="860" y="285" text-anchor="middle" dominant-baseline="middle">9栋</text>
+
+  <rect class="building" x="970" y="250" width="120" height="70" rx="6" />
+  <text class="label" x="1030" y="285" text-anchor="middle" dominant-baseline="middle">10栋</text>
+
+  <!-- Row 3 -->
+  <rect class="building" x="140" y="460" width="120" height="70" rx="6" />
+  <text class="label" x="200" y="495" text-anchor="middle" dominant-baseline="middle">11栋</text>
+
+  <rect class="building" x="320" y="460" width="120" height="70" rx="6" />
+  <text class="label" x="380" y="495" text-anchor="middle" dominant-baseline="middle">12栋</text>
+
+  <rect class="building" x="630" y="460" width="120" height="70" rx="6" />
+  <text class="label" x="690" y="495" text-anchor="middle" dominant-baseline="middle">13栋</text>
+
+  <rect class="building" x="800" y="460" width="120" height="70" rx="6" />
+  <text class="label" x="860" y="495" text-anchor="middle" dominant-baseline="middle">14栋</text>
+
+  <rect class="building" x="970" y="460" width="120" height="70" rx="6" />
+  <text class="label" x="1030" y="495" text-anchor="middle" dominant-baseline="middle">15栋</text>
+
+  <!-- Row 4 -->
+  <rect class="building" x="140" y="570" width="120" height="70" rx="6" />
+  <text class="label" x="200" y="605" text-anchor="middle" dominant-baseline="middle">16栋</text>
+
+  <rect class="building" x="320" y="570" width="120" height="70" rx="6" />
+  <text class="label" x="380" y="605" text-anchor="middle" dominant-baseline="middle">17栋</text>
+
+  <rect class="building" x="630" y="570" width="120" height="70" rx="6" />
+  <text class="label" x="690" y="605" text-anchor="middle" dominant-baseline="middle">18栋</text>
+
+  <rect class="building" x="800" y="570" width="120" height="70" rx="6" />
+  <text class="label" x="860" y="605" text-anchor="middle" dominant-baseline="middle">19栋</text>
+
+  <rect class="building" x="970" y="570" width="120" height="70" rx="6" />
+  <text class="label" x="1030" y="605" text-anchor="middle" dominant-baseline="middle">20栋</text>
+
+  <!-- North arrow for orientation -->
+  <g transform="translate(120,70)">
+    <polygon points="0,20 10,0 20,20" fill="#2f3437" />
+    <rect x="9" y="20" width="2" height="20" fill="#2f3437" />
+    <text class="label" x="10" y="48" text-anchor="middle">北</text>
+  </g>
+</svg>
