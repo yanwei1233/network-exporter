@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <title>20栋居民楼小区平面图（3个出入口）</title>
+  <desc>示意性布局：围墙、主环路、20栋居民楼、中心绿地、三个出入口（北/西/南）。</desc>
+  <style>
+    .fence { stroke: #444; stroke-width: 6; fill: none; stroke-dasharray: 14 8; vector-effect: non-scaling-stroke; }
+    .road { stroke: #666; stroke-width: 30; fill: none; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .building { fill: #e6f0ff; stroke: #2b6cb0; stroke-width: 2; }
+    .building-label { font-family: Arial, "Noto Sans CJK SC", sans-serif; font-size: 14px; fill: #1a365d; font-weight: bold; }
+    .gate { fill: #ffb703; stroke: #a86d00; stroke-width: 2; }
+    .gate-label { font-family: Arial, "Noto Sans CJK SC", sans-serif; font-size: 16px; font-weight: bold; fill: #7a4800; }
+    .green { fill: #c7f9cc; stroke: #38a169; stroke-width: 2; }
+    .park-label { font-family: Arial, "Noto Sans CJK SC", sans-serif; font-size: 18px; fill: #1b5e20; font-weight: bold; }
+    .legend text { font-family: Arial, "Noto Sans CJK SC", sans-serif; font-size: 14px; fill: #2d3748; }
+    .north { fill: none; stroke: #222; stroke-width: 3; vector-effect: non-scaling-stroke; }
+    .north-text { font-family: Arial, "Noto Sans CJK SC", sans-serif; font-size: 14px; fill: #222; }
+    .title { font-family: Arial, "Noto Sans CJK SC", sans-serif; font-size: 20px; font-weight: bold; fill: #2d3748; }
+    .subtitle { font-family: Arial, "Noto Sans CJK SC", sans-serif; font-size: 12px; fill: #4a5568; }
+  </style>
+
+  <!-- 标题 -->
+  <text class="title" x="40" y="28">20栋居民楼小区平面图（3个出入口）</text>
+  <text class="subtitle" x="40" y="48">示意图（非精确比例，可按需调整）</text>
+
+  <!-- 围墙 -->
+  <rect class="fence" x="30" y="30" width="1140" height="740" rx="8" ry="8" />
+
+  <!-- 出入口（北/西/南） -->
+  <!-- 北门 -->
+  <rect class="gate" x="550" y="15" width="100" height="30" rx="4" />
+  <text class="gate-label" x="600" y="14" text-anchor="middle">北门</text>
+  <!-- 西门 -->
+  <rect class="gate" x="15" y="350" width="30" height="100" rx="4" />
+  <text class="gate-label" x="14" y="402" text-anchor="end" dominant-baseline="middle">西门</text>
+  <!-- 南门 -->
+  <rect class="gate" x="550" y="755" width="100" height="30" rx="4" />
+  <text class="gate-label" x="600" y="796" text-anchor="middle">南门</text>
+
+  <!-- 主环路 -->
+  <rect class="road" x="120" y="120" width="960" height="560" rx="30" ry="30" />
+
+  <!-- 中心绿地 / 花园 -->
+  <ellipse class="green" cx="600" cy="400" rx="200" ry="120" />
+  <text class="park-label" x="600" y="400" text-anchor="middle" dominant-baseline="middle">中心绿地</text>
+
+  <!-- 20栋居民楼：4行×5列网格布局（位于环路内侧） -->
+  <!-- 网格起点与尺寸：x0=180, y0=180, 列宽=168, 行高=110，单体=120×70，内边距水平24/垂直20 -->
+  <!-- 第1行 -->
+  <g>
+    <rect class="building" x="204" y="200" width="120" height="70" rx="6" />
+    <text class="building-label" x="264" y="237" text-anchor="middle" dominant-baseline="middle">1栋</text>
+  </g>
+  <g>
+    <rect class="building" x="372" y="200" width="120" height="70" rx="6" />
+    <text class="building-label" x="432" y="237" text-anchor="middle" dominant-baseline="middle">2栋</text>
+  </g>
+  <g>
+    <rect class="building" x="540" y="200" width="120" height="70" rx="6" />
+    <text class="building-label" x="600" y="237" text-anchor="middle" dominant-baseline="middle">3栋</text>
+  </g>
+  <g>
+    <rect class="building" x="708" y="200" width="120" height="70" rx="6" />
+    <text class="building-label" x="768" y="237" text-anchor="middle" dominant-baseline="middle">4栋</text>
+  </g>
+  <g>
+    <rect class="building" x="876" y="200" width="120" height="70" rx="6" />
+    <text class="building-label" x="936" y="237" text-anchor="middle" dominant-baseline="middle">5栋</text>
+  </g>
+
+  <!-- 第2行 -->
+  <g>
+    <rect class="building" x="204" y="310" width="120" height="70" rx="6" />
+    <text class="building-label" x="264" y="347" text-anchor="middle" dominant-baseline="middle">6栋</text>
+  </g>
+  <g>
+    <rect class="building" x="372" y="310" width="120" height="70" rx="6" />
+    <text class="building-label" x="432" y="347" text-anchor="middle" dominant-baseline="middle">7栋</text>
+  </g>
+  <g>
+    <rect class="building" x="540" y="310" width="120" height="70" rx="6" />
+    <text class="building-label" x="600" y="347" text-anchor="middle" dominant-baseline="middle">8栋</text>
+  </g>
+  <g>
+    <rect class="building" x="708" y="310" width="120" height="70" rx="6" />
+    <text class="building-label" x="768" y="347" text-anchor="middle" dominant-baseline="middle">9栋</text>
+  </g>
+  <g>
+    <rect class="building" x="876" y="310" width="120" height="70" rx="6" />
+    <text class="building-label" x="936" y="347" text-anchor="middle" dominant-baseline="middle">10栋</text>
+  </g>
+
+  <!-- 第3行 -->
+  <g>
+    <rect class="building" x="204" y="420" width="120" height="70" rx="6" />
+    <text class="building-label" x="264" y="457" text-anchor="middle" dominant-baseline="middle">11栋</text>
+  </g>
+  <g>
+    <rect class="building" x="372" y="420" width="120" height="70" rx="6" />
+    <text class="building-label" x="432" y="457" text-anchor="middle" dominant-baseline="middle">12栋</text>
+  </g>
+  <g>
+    <rect class="building" x="540" y="420" width="120" height="70" rx="6" />
+    <text class="building-label" x="600" y="457" text-anchor="middle" dominant-baseline="middle">13栋</text>
+  </g>
+  <g>
+    <rect class="building" x="708" y="420" width="120" height="70" rx="6" />
+    <text class="building-label" x="768" y="457" text-anchor="middle" dominant-baseline="middle">14栋</text>
+  </g>
+  <g>
+    <rect class="building" x="876" y="420" width="120" height="70" rx="6" />
+    <text class="building-label" x="936" y="457" text-anchor="middle" dominant-baseline="middle">15栋</text>
+  </g>
+
+  <!-- 第4行 -->
+  <g>
+    <rect class="building" x="204" y="530" width="120" height="70" rx="6" />
+    <text class="building-label" x="264" y="567" text-anchor="middle" dominant-baseline="middle">16栋</text>
+  </g>
+  <g>
+    <rect class="building" x="372" y="530" width="120" height="70" rx="6" />
+    <text class="building-label" x="432" y="567" text-anchor="middle" dominant-baseline="middle">17栋</text>
+  </g>
+  <g>
+    <rect class="building" x="540" y="530" width="120" height="70" rx="6" />
+    <text class="building-label" x="600" y="567" text-anchor="middle" dominant-baseline="middle">18栋</text>
+  </g>
+  <g>
+    <rect class="building" x="708" y="530" width="120" height="70" rx="6" />
+    <text class="building-label" x="768" y="567" text-anchor="middle" dominant-baseline="middle">19栋</text>
+  </g>
+  <g>
+    <rect class="building" x="876" y="530" width="120" height="70" rx="6" />
+    <text class="building-label" x="936" y="567" text-anchor="middle" dominant-baseline="middle">20栋</text>
+  </g>
+
+  <!-- 指北针 -->
+  <g>
+    <line class="north" x1="1100" y1="120" x2="1100" y2="60" />
+    <polygon points="1100,40 1090,60 1110,60" fill="#222" />
+    <text class="north-text" x="1100" y="36" text-anchor="middle">N / 北</text>
+  </g>
+
+  <!-- 图例 -->
+  <g class="legend" transform="translate(950, 640)">
+    <rect x="0" y="0" width="220" height="130" rx="8" fill="#ffffff" stroke="#cbd5e0" />
+    <text x="12" y="24" font-weight="bold">图例</text>
+
+    <rect class="building" x="12" y="38" width="24" height="16" rx="3" />
+    <text x="44" y="50">居民楼</text>
+
+    <rect class="gate" x="12" y="66" width="24" height="10" rx="2" />
+    <text x="44" y="75">出入口</text>
+
+    <line x1="12" y1="98" x2="36" y2="98" stroke="#666" stroke-width="10" />
+    <text x="44" y="102">主环路</text>
+
+    <rect x="12" y="112" width="24" height="12" fill="#c7f9cc" stroke="#38a169" />
+    <text x="44" y="122">绿地</text>
+  </g>
+</svg>
